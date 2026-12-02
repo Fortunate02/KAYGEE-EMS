@@ -13,64 +13,94 @@
 
 <body>
 
-    <!-- Navigation -->
-  <nav class="bg-white shadow-lg sticky top-0 z-50">
-    <div class="max-w-7xl mx-auto flex justify-between items-center px-6 h-20">
+    <!-- ================================= -->
+    <!-- NAVIGATION -->
+    <!-- ================================= -->
 
-      <!-- Logo -->
-      <div class="flex items-center">
-        <img src="./" alt="KAYGEE EMS" class="h-20">
-        <span class="ml-4 text-3xl font-bold luxury-text-gradient h-14">KAYGEE EMS</span>
-      </div>
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
 
-      <!-- Desktop Menu -->
-      <div id="nav-links" class="hidden md:flex space-x-8">
-        <a href="../index.html">Home</a>
-        <a href="../pages/services.html">Service</a>
-        <a href="../pages/vacancies.html" class="text-primary">Vacancies</a>
-        <a href="../pages/contact_us.html">Contact</a>
-        <a href="../pages/about_us.html">About Us</a>
-        <a href="../pages/request-assistance.html">Request Assistance</a>
-      </div>
+        <div class="max-w-7xl mx-auto flex justify-between items-center px-6 h-20">
 
-      <!-- Hamburger Button (Mobile only) -->
-      <button id="hamburger" class="md:hidden flex flex-col gap-1.5 focus:outline-none">
-        <span class="w-6 h-0.5 bg-black"></span>
-        <span class="w-6 h-0.5 bg-black"></span>
-        <span class="w-6 h-0.5 bg-black"></span>
-      </button>
-    </div>
+            <div class="flex items-center">
 
-    <!-- Mobile Menu -->
+                <!--   <img src="../assests/logo.png" alt="KAYGEE EMS Logo" class="h-14">  -->
 
-    <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg px-6 pb-6">
+                <span class="ml-4 text-3xl font-bold luxury-text-gradient">
+                    KAYGEE EMS
+                </span>
 
-      <a href="../index.html" class="block py-3">
-        Home
-      </a>
+            </div>
 
-      <a href="../pages/services.html" class="block py-3">
-        Service
-      </a>
+            <!-- Desktop Menu -->
 
-      <a href="../pages/contact_us.html" class="block py-3">
-        Vacancies
-      </a>
+            <div id="nav-links" class="hidden md:flex space-x-8">
 
-      <a href="../pages/contact_us.html" class="block py-3">
-        Contact
-      </a>
+                <a href="./index.html">Home</a>
 
-      <a href="../pages/about_us.html" class="block py-3">
-        About Us
-      </a>
+                <a href="./pages/services.html">Services</a>
 
-      <a href="../pages/request-assistance.html" class="block py-3">
-        Request Assistance
-      </a>
-      
-    </div>
-  </nav>
+                <a href="./pages/vacancies.html">Vacancies</a>
+
+                <a href="./pages/about_us.html" class="text-primary">About Us</a>
+
+                <a href="./pages/contact_us.html">Contact</a>
+
+                <a href="./pages/request-assistance.html">Request Assistance</a>
+
+                <!-- Login Button -->
+                <a href="../pages/login.html" class="flex items-center gap-2 bg-orange-500 hover:bg-orange-600
+              text-white font-semibold px-5 py-2.5 rounded-lg
+              transition duration-300 shadow-md">
+
+                    <i class="fa-solid fa-right-to-bracket"></i>
+                    Login
+                </a>
+
+            </div>
+
+            <!-- Hamburger -->
+
+            <button id="hamburger" class="md:hidden flex flex-col gap-1.5 focus:outline-none">
+
+                <span class="w-6 h-0.5 bg-black"></span>
+                <span class="w-6 h-0.5 bg-black"></span>
+                <span class="w-6 h-0.5 bg-black"></span>
+
+            </button>
+
+        </div>
+
+        <!-- Mobile Menu -->
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg px-6 pb-6">
+
+            <a href="./index.html" class="block py-3">Home</a>
+
+            <a href="./pages/services.html" class="block py-3">Services</a>
+
+            <a href="./pages/vacancies.html" class="block py-3">Vacancies</a>
+
+            <a href="./pages/about_us.html" class="block py-3">About Us</a>
+
+            <a href="./pages/contact_us.html" class="block py-3">Contact</a>
+
+            <a href="./pages/request-assistance.html" class="block py-3">
+                Request Assistance
+            </a>
+
+            <!-- Mobile Login Button -->
+            <a href="../pages/login.html" class="flex items-center justify-center gap-2 mt-4
+              bg-orange-500 hover:bg-orange-600 text-white
+              font-semibold py-3 rounded-lg transition duration-300">
+
+                <i class="fa-solid fa-right-to-bracket"></i>
+                Login
+
+            </a>
+
+        </div>
+
+    </nav>
 
     <!-- CAREERS SECTION -->
     <section class="career-section">
