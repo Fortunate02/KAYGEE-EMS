@@ -275,6 +275,69 @@ a {
     margin: 20px 0;
 }
 
+/* ===== MODAL SCROLLBAR FIX ===== */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: none;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px 16px;
+  z-index: 999;
+  overflow-y: auto;
+}
+
+.modal-content {
+  background: #fff;
+  width: 100%;
+  max-width: 680px;
+  border-radius: 18px;
+  padding: 32px;
+  position: relative;
+  max-height: 90vh; /* modal never taller than screen */
+  overflow-y: auto; /* <-- this adds the scrollbar */
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #c00 #f1f1f1;
+}
+
+/* Chrome / Edge / Safari scrollbar */
+.modal-content::-webkit-scrollbar {
+  width: 8px;
+}
+.modal-content::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+.modal-content::-webkit-scrollbar-thumb {
+  background: #c00; /* KAYGEE red - change to your brand color */
+  border-radius: 10px;
+}
+.modal-content::-webkit-scrollbar-thumb:hover {
+  background: #900;
+}
+
+/* Keep close button visible while scrolling */
+.modal-content .close-icon {
+  position: sticky;
+  top: 0;
+  float: right;
+  z-index: 10;
+  background: #eee;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .modal { padding: 10px; }
+  .modal-content { padding: 20px; max-height: 95vh; }
+}
+
 /* =========================
    FOOTER
 ========================= */

@@ -82,8 +82,36 @@ function openJobModal(key) {
   document.getElementById('jobBenefits').innerHTML = job.benefits.map(r => `<li>${r}</li>`).join('');
   document.getElementById('modalApplyBtn').onclick = () => { closeModal(); openApplication(job.title); };
   document.getElementById('jobModal').style.display = 'flex';
+  document.body.style.overflow = 'hidden'; // lock background
+  // reset scroll to top every time it opens
+  document.querySelector('#jobModal .modal-content').scrollTop = 0;
 }
-function closeModal() { document.getElementById('jobModal').style.display = 'none'; }
+function closeModal() {
+  document.getElementById('jobModal').style.display = 'none';
+  document.body.style.overflow = 'auto';
+}
+
+function openApplication(jobTitle) {
+  document.getElementById('applyTitle').textContent = jobTitle;
+  document.getElementById('positionInput').value = jobTitle;
+  document.getElementById('applyModal').style.display = 'flex';
+  document.body.style.overflow = 'hidden'; // lock background
+  document.querySelector('#applyModal .modal-content').scrollTop = 0;
+}
+function closeApplyModal() {
+  document.getElementById('applyModal').style.display = 'none';
+  document.body.style.overflow = 'auto';
+}
+
+// Close modal when clicking outside the white box
+document.querySelectorAll('.modal').forEach(modal => {
+  modal.addEventListener('click', e => {
+    if (e.target === modal) {
+      modal.style.display = 'none';
+      document.body.style.overflow = 'auto';
+    }
+  });
+});
 
 // --- APPLY MODAL ---
 const docs = ["Curriculum Vitae (CV)", "ID / Identity Document", "Driver's Licence", "Trade Certificate", "Matric Certificate", "Qualification / Degree", "Other Supporting Documents"];
